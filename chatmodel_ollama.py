@@ -1,4 +1,5 @@
 import os
+
 from dotenv import load_dotenv
 
 load_dotenv()
@@ -6,7 +7,6 @@ openai_api_key = os.getenv('OPENAI_API_KEY')
 
 from langchain_core.prompts import PromptTemplate
 from langchain_ollama import ChatOllama
-
 
 
 def main():

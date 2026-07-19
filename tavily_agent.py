@@ -1,16 +1,17 @@
 import os
+
 from dotenv import load_dotenv
 
 load_dotenv()
 openai_api_key = os.getenv('OPENAI_API_KEY')
 
-from langchain_core.prompts import PromptTemplate
-from langchain_openai import ChatOpenAI
-from langchain_core.messages import HumanMessage
-from langchain_tavily import TavilySearch
-from tavily import TavilyClient
 from langchain.agents import create_agent
 from langchain.tools import tool
+from langchain_core.messages import HumanMessage
+from langchain_core.prompts import PromptTemplate
+from langchain_openai import ChatOpenAI
+from langchain_tavily import TavilySearch
+from tavily import TavilyClient
 
 tavily = TavilyClient()
 
